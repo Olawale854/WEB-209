@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MY World</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --nav: #f7f7f8;
+        --accent: #0366d6;
+      }
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto,
+          "Helvetica Neue", Arial;
+        color: #111;
+        background: var(--bg);
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 28px;
+        background: var(--nav);
+        border-bottom: 1px solid #e6e6e6;
+      }
+      nav .left {
+        display: flex;
+        gap: 18px;
+        align-items: center;
+      }
+      nav a {
+        color: #111;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .signin {
+        background: var(--accent);
+        color: #fff;
+        padding: 8px 14px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      main {
+        height: calc(100vh - 56px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .message {
+        font-size: 28px;
+        font-weight: 700;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="left">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </div>
+      <a class="signin" href="#">Sign In</a>
+    </nav>
+
+    <main>
+      <div class="message">Hello <strong>Welcome to MY World</strong></div>
+    </main>
+  </body>
+</html>
